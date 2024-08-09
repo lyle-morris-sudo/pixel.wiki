@@ -3,17 +3,15 @@ A UX Designer I is an entry-level professional in the field of user-centered des
 
 These are general guidelines, and the specific responsibilities may vary based on the organization and the unique requirements of the role. Additionally, a UX Designer I may gradually take on more responsibilities as they gain experience and expertise.
 
-### Responsibilities
-
-#### User Research:
+**User Research**
 - [ ] Conduct user interviews, surveys, and usability testing to gather insights.
 - [ ] Analyze and interpret user feedback to inform design decisions.
 
-#### Information Architecture:
+**Information Architecture**
 - [ ] Develop site maps, user flows, and wireframes to define the structure and organization of digital products.
 - [ ] Ensure information is presented in a clear and intuitive manner.
 
-#### Interaction Design:
+**Interaction Design**
 - [ ] Create interactive prototypes to demonstrate and test design concepts.
 - [ ] Define and design user interactions and workflows.
 
